@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
 #
-# markdown-mermaid-render.sh — Batch render Mermaid code blocks from a Markdown file
+# markdown-mermaid-export.sh — Batch render Mermaid code blocks from a Markdown file
 # to SVG + PNG using the MermaidChart theme via headless Chromium.
 #
-# Usage:  markdown-mermaid-render.sh <markdown-file>
+# Usage:  markdown-mermaid-export.sh <markdown-file>
 # Env:    MERMAID_SCALE  — PNG device scale factor (default: 8)
 #         MERMAID_THEME  — Mermaid theme name (default: mc)
 

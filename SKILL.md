@@ -1,5 +1,5 @@
 ---
-name: markdown-mermaid-render
+name: markdown-mermaid-export
 description: Render Mermaid code blocks from Markdown files to high-quality SVG + PNG images using the MermaidChart theme. Use when the user wants to export, render, batch-convert, or screenshot Mermaid diagrams, or mentions mermaid-to-image, mermaid PNG, or diagram export.
 ---
 
@@ -19,9 +19,9 @@ Determine the script path based on where this skill is installed:
 
 | Install type | Script path                                                                   |
 | ------------ | ----------------------------------------------------------------------------- |
-| Personal     | `~/.cursor/skills/markdown-mermaid-render/scripts/markdown-mermaid-render.sh` |
-| Project      | `.cursor/skills/markdown-mermaid-render/scripts/markdown-mermaid-render.sh`   |
-| Cloned repo  | `<repo>/scripts/markdown-mermaid-render.sh`                                   |
+| Personal     | `~/.cursor/skills/markdown-mermaid-export/scripts/markdown-mermaid-export.sh` |
+| Project      | `.cursor/skills/markdown-mermaid-export/scripts/markdown-mermaid-export.sh`   |
+| Cloned repo  | `<repo>/scripts/markdown-mermaid-export.sh`                                   |
 
 ```bash
 bash <script-path> <markdown-file>

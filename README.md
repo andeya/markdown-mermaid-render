@@ -1,4 +1,4 @@
-# markdown-mermaid-render
+# markdown-mermaid-export
 
 A [Cursor Skill](https://docs.cursor.com/context/skills) that batch-renders Mermaid code blocks from Markdown files to **SVG + PNG** using the [MermaidChart](https://www.mermaidchart.com/) theme — pixel-accurate to the Cursor / VS Code extension preview.
 
@@ -26,25 +26,25 @@ Clone or copy into your personal skills directory:
 
 ```bash
 # Personal (available across all projects)
-git clone https://github.com/<your-org>/markdown-mermaid-render.git ~/.cursor/skills/markdown-mermaid-render
+git clone https://github.com/<your-org>/markdown-mermaid-export.git ~/.cursor/skills/markdown-mermaid-export
 
 # Or project-level (shared via repo)
-git clone https://github.com/<your-org>/markdown-mermaid-render.git .cursor/skills/markdown-mermaid-render
+git clone https://github.com/<your-org>/markdown-mermaid-export.git .cursor/skills/markdown-mermaid-export
 ```
 
-Once installed, Cursor will auto-discover the skill. You can also attach it manually via `@markdown-mermaid-render` in chat.
+Once installed, Cursor will auto-discover the skill. You can also attach it manually via `@markdown-mermaid-export` in chat.
 
 ### Standalone (without Cursor)
 
 ```bash
-git clone https://github.com/<your-org>/markdown-mermaid-render.git
-bash markdown-mermaid-render/scripts/markdown-mermaid-render.sh path/to/document.md
+git clone https://github.com/<your-org>/markdown-mermaid-export.git
+bash markdown-mermaid-export/scripts/markdown-mermaid-export.sh path/to/document.md
 ```
 
 ## Usage
 
 ```bash
-bash ~/.cursor/skills/markdown-mermaid-render/scripts/markdown-mermaid-render.sh <markdown-file>
+bash ~/.cursor/skills/markdown-mermaid-export/scripts/markdown-mermaid-export.sh <markdown-file>
 ```
 
 Output is written to `{filename}-mermaid/` next to the source file:
@@ -66,7 +66,7 @@ document-mermaid/
 | `MERMAID_THEME` | `mc`    | Mermaid theme name                           |
 
 ```bash
-MERMAID_SCALE=4 bash scripts/markdown-mermaid-render.sh doc.md
+MERMAID_SCALE=4 bash scripts/markdown-mermaid-export.sh doc.md
 ```
 
 ![ScreenShot.png](ScreenShot.png)
