@@ -69,6 +69,8 @@ document-mermaid/
 MERMAID_SCALE=4 bash scripts/markdown-mermaid-render.sh doc.md
 ```
 
+![ScreenShot.png](ScreenShot.png)
+
 ## How It Works
 
 ````
